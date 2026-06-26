@@ -1,0 +1,22 @@
+{
+  "name": "perla-negra-web",
+  "version": "1.0.0",
+  "description": "Aplicacion web para la Cevicheria Perla Negra de Cajamarca.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "cevicheria",
+    "restaurante",
+    "cajamarca",
+    "express",
+    "bootstrap"
+  ],
+  "author": "Proyecto academico - Programacion Web",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
